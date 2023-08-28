@@ -1,9 +1,11 @@
 This section is to explain the code developed in Typescript, node.js, and react. 
 
-First of all, the code has been modified to add the "Journey of Event" button at /src/components/events/event-private-profile.tsx as shown in the figure below:
+First of all, the code has been modified to add the "Journey of Event" button at /src/components/events/event-private-profile.tsx 
+as shown in the figure below:
 ![image](https://github.com/moshi016/life-research-members-portal/assets/134621073/b63f86d6-f4b2-4490-8cbd-a1e372baf7bb)
 
-Therefore, we added a few lines to the button at /src/components/events/event-private-profile.tsx shown in the figure below:
+We added a few lines to the button at /src/components/events/event-private-profile.tsx shown in the figure below:
+
 ![image](https://github.com/moshi016/life-research-members-portal/assets/134621073/727716fa-d545-4502-921d-5a4278ea5558)
 ![image](https://github.com/moshi016/life-research-members-portal/assets/134621073/12767393-e0fa-4090-92ea-003a7888f243)
 
