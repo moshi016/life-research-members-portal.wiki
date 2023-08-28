@@ -76,7 +76,7 @@ export default PrivatejoePage;
 
 
 ## Routing
-To route this page, it has been add to our routing page as  **joe: (id: number) => "/joe/" + id + "/private"** at /src/routing/page-routes.ts
+To route this page, it has been added to our routing page as  **joe: (id: number) => "/joe/" + id + "/private"** at /src/routing/page-routes.ts
 
 
 
