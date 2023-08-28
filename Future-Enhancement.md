@@ -6,7 +6,7 @@ Here are some suggestions for future development and optimizations for the proje
 
 **Reporting Options:** Provide users with options to choose the scope and content of the report, such as specific events, time frames, and data fields.
 
-**Download and Sharing:** Enable users to download the generated report as a downloadable file (PDF, CSV, etc.) and share it with others.
+**Download and Sharing:** Enable users to download the generated report as a downloadable file (PDF, Doc, etc.) and share it with others.
 
 **Optimize Rendering:**
 
