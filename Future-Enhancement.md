@@ -1,4 +1,4 @@
-here are some suggestions for future development and optimizations for the project:
+Here are some suggestions for future development and optimizations for the project:
 
 **Render Reporting:**
 
@@ -10,7 +10,7 @@ here are some suggestions for future development and optimizations for the proje
 
 **Optimize Rendering:**
 
-**Memoization and UseMemo:** Utilize the React.memo higher-order component to memoize and prevent unnecessary re-renders of components, especially those with static props. Also, consider using the useMemo hook to cache expensive computations within components.
+**Memoization and UseMemo:** Utilize the React.memo higher-order components to memoize and prevent unnecessary re-renders of components, especially those with static props. Also, consider using the useMemo hook to cache expensive computations within components.
 
 **Virtualization:** Implement virtualization techniques like "react-virtualized" or "react-window" for handling large lists of events more efficiently, which can enhance performance by rendering only the visible items.
 
