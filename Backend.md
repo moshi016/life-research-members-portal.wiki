@@ -22,14 +22,18 @@ This part is responsible for rendering and managing the display of event details
 The component is accepting a single prop named event, which is expected to be of type EventPrivateInfo.
 
 Inside the component function, two pieces of state are defined using the useState hook:
+
 **expandedEventDetails**: Tracks whether the detailed information about the event is expanded or collapsed.
+
 **expandedEvent**: Tracks whether the hierarchy of child events is expanded or collapsed.
 
 Two event handler functions are defined:
+
 **handleEventDetailsToggle**: Toggles the value of expandedEventDetails when the event details toggle is clicked.
+
 **handleEventToggle**: Toggles the value of expandedEvent when the event toggle is clicked.
 
-The component renders a main container <div> that holds the event-related content. Inside this container, there are multiple nested elements:
+The component renders a main container that holds the event-related content. Inside this container, there are multiple nested elements:
 
 A row container for the expand/collapse icons and event name.
 The first icon, <CaretDownOutlined /> or <CaretRightOutlined />, toggles the visibility of child events based on the expandedEvent state.
