@@ -16,6 +16,6 @@ Here are some suggestions for future development and optimizations for the proje
 
 **API and Data Fetching:**
 
-**Caching and Request Batching:** Implement caching mechanisms to avoid redundant API calls. Additionally, batch requests when possible to reduce the number of network requests.
+**Caching and Request Batching:** Implement caching mechanisms to avoid redundant API calls. Additionally, batch requests, when possible, reduce the number of network requests.
 
-**Pagination:** If dealing with a large dataset, implement pagination for fetching events in smaller chunks to improve load times.
+
