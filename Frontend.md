@@ -9,7 +9,7 @@ Upon spotting an event of interest, users can effortlessly click on it to gain a
 ![image](https://github.com/moshi016/life-research-members-portal/assets/134621073/90e4fd8c-6792-40a7-9390-c216d67efe7a)
 
 
-
+## Journey of Event Page
 
 Under the summarized table mentioned above, a placed button labeled "Journey of Event" beckons. Clicking this button unveils a hierarchical view specific to the chosen event, complete with pertinent details. The visualization below illustrates this feature:
 ![image](https://github.com/moshi016/life-research-members-portal/assets/134621073/4326c017-8436-4ddc-b801-759dccf745e7)
@@ -35,6 +35,11 @@ In the event summary (![image](https://github.com/moshi016/life-research-members
 Once the user clicks on the (
 ![image](https://github.com/moshi016/life-research-members-portal/assets/134621073/83960d42-c438-48da-a900-fda8c848e4e3)
 ), it will display the event's child event, if any.
+
+## Reporting
+Once the "Generate Button" is clicked, it will generate all events and details of the event as an expandable view, as in the figure below:
+![image](https://github.com/moshi016/life-research-members-portal/assets/134621073/cd5cdc3c-3f44-4bc0-a868-768804870d88)
+  
 
 
 ## Pages
@@ -73,10 +78,47 @@ const PrivatejoePage: NextPage = () => {
 
 export default PrivatejoePage;
 ```
+For reporting, a report folder has been created at src/pages/report as followed:
+```
+import { useRouter } from "next/router";
+import type { NextPage } from "next/types";
+import { useContext, useEffect } from "react";
 
+import { ActiveAccountCtx } from "../../../services/context/active-account-ctx";
+import CardSkeleton from "../../../components/loading/card-skeleton";
+import PageRoutes from "../../../routing/page-routes";
+
+const ReportPage: NextPage = () => {
+  const router = useRouter();
+  const { localAccount, loading } = useContext(ActiveAccountCtx);
+  const { id: idString } = router.query;
+
+  useEffect(() => {
+    if (!(typeof idString === "string")) {
+      return;
+    }
+    if (loading) return;
+
+    const id = parseInt(idString);
+
+    if (localAccount?.is_admin) {
+      router.replace(PageRoutes.privateEventProfile(id));
+      return;
+    } else {
+      router.replace(PageRoutes.publicEventProfile(id));
+    }
+  }, [localAccount, loading, idString, router]);
+
+  return <CardSkeleton />;
+};
+
+export default ReportPage;
+
+```
 
 ## Routing
-To route this page, it has been added to our routing page as  **joe: (id: number) => "/joe/" + id + "/private"** at /src/routing/page-routes.ts
+To route these page above, it has been added to our routing page at src/routing/page-routes.ts as  **joe: (id: number) => "/joe/" + id + "/private"** and 
+**report:(id: number) => "/report/" + id + "/private"**
 
 
 
