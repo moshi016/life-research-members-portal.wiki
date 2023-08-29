@@ -242,8 +242,7 @@ If there's more than one product, a "View more..." link is displayed when collap
 In summary, the ExpandableProduct component effectively handles the presentation of products related to an event. It allows users to either get a concise overview or delve into the details of the products based on their preferences, thereby enhancing the user experience.
 
 ## components/report
-
-
+In this part it will generate simple report without any expandable option of an desired event. It will expand all the events and it's details once the generate button is clicked. 
 
 
 ## API Call
