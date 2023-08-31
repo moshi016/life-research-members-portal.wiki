@@ -27,7 +27,7 @@ In our development, we have categorized into two parts:
 ### Summary of an event
 ![image](https://github.com/moshi016/life-research-members-portal/assets/134621073/0056db91-b20e-4d19-ba8d-e1353c021f9d)
 
-In the event summary (![image](https://github.com/moshi016/life-research-members-portal/assets/134621073/34d862f5-eb49-4cd8-8862-c3526d5329a5)), it displays the **title of the event**, **type of event**, **start date** and **number of next event/s**. Once a user expands, the user can see a detailed view of the **member involved**, **grant**, **partner involved**, and any **product** has resulted such as a book papeetc on. 
+In the event summary (![image](https://github.com/moshi016/life-research-members-portal/assets/134621073/34d862f5-eb49-4cd8-8862-c3526d5329a5)), it displays the **title of the event**, **type of event**, **start date** and **number of next event/s**. Once a user expands, the user can see a detailed view of the **member involved**, **grant**, **partner involved**, and any **product** has resulted such as book, paper etc. 
 
 ### Child Event/s
 ![image](https://github.com/moshi016/life-research-members-portal/assets/134621073/fda63e8f-5446-44a8-a170-bab43941fa14)
